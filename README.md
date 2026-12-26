@@ -1,2 +1,2 @@
-# El-Huesp-d
+# El-Huesped
 Horror game
